@@ -1,9 +1,10 @@
 name: Aggiorna il contatore delle firme
 
-# Ogni mezz'ora (ai minuti 7 e 37). La pagina viene ripubblicata solo se il numero o la data cambiano.
+# Una volta al giorno, a mezzanotte ora italiana (le 23:00 UTC, con l'ora solare).
+# La pagina viene ripubblicata solo se il numero o la data cambiano.
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "0 23 * * *"
   workflow_dispatch:
 
 permissions:
